@@ -1,0 +1,32 @@
+# Environnement — NE JAMAIS committer
+.env
+.env.local
+.env.production
+
+# Dépendances
+vendor/
+node_modules/
+
+# Logs
+storage/logs/*.log
+storage/cache/*
+
+# Uploads utilisateurs
+storage/uploads/*
+public/uploads/*
+!storage/uploads/.gitkeep
+!public/uploads/.gitkeep
+
+# Système
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# PHP
+*.php~ 
